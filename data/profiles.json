@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-19T19:01:25.417Z",
+  "updatedAt": "2026-12-05T03:48:03.920Z",
   "profiles": [
     {
       "id": "elias-george",
@@ -229,6 +229,20 @@
       "longestTaskMinutes": 98,
       "currentStreak": 10,
       "longestStreak": 11
+    },
+    {
+      "id": "agerman77",
+      "name": "agerman77",
+      "handle": "@agerman77",
+      "location": "Madrid",
+      "country": "Spain",
+      "countryCode": "ES",
+      "flag": "🇪🇸",
+      "lifetimeTokens": 10400000000,
+      "peakTokens": 667600000,
+      "longestTaskMinutes": 335,
+      "currentStreak": 12,
+      "longestStreak": 44
     },
     {
       "id": "wencm",

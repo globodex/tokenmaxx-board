@@ -135,11 +135,11 @@
       "id": "killerchg",
       "name": "KillerChg",
       "handle": "@c52myzdpwq",
-      "lifetimeTokens": 30600000000,
+      "lifetimeTokens": 34100000000,
       "peakTokens": 2526800000,
       "longestTaskMinutes": 257,
-      "currentStreak": 29,
-      "longestStreak": 29
+      "currentStreak": 32,
+      "longestStreak": 32
     },
     {
       "id": "christos-moshovitis",

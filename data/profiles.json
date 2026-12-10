@@ -117,6 +117,19 @@
       "activitySeed": 221
     },
     {
+      "id": "killerchg",
+      "name": "KillerChg",
+      "handle": "@c52myzdpwq",
+      "lifetimeTokens": 34900000000,
+      "peakTokens": 2526800000,
+      "longestTaskMinutes": 257,
+      "currentStreak": 36,
+      "longestStreak": 36,
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flag": "🇦🇷"
+    },
+    {
       "id": "adrianmelic",
       "name": "adrianmelic",
       "handle": "@adrianmelic",
@@ -130,19 +143,6 @@
       "currentStreak": 85,
       "longestStreak": 85,
       "activitySeed": 1145
-    },
-    {
-      "id": "killerchg",
-      "name": "KillerChg",
-      "handle": "@c52myzdpwq",
-      "lifetimeTokens": 34900000000,
-      "peakTokens": 2526800000,
-      "longestTaskMinutes": 257,
-      "currentStreak": 36,
-      "longestStreak": 36,
-      "country": "Argentina",
-      "countryCode": "AR",
-      "flag": "🇦🇷"
     },
     {
       "id": "christos-moshovitis",

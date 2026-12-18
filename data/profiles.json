@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T03:48:03.920Z",
+  "updatedAt": "2026-12-18T19:52:47.115Z",
   "profiles": [
+    {
+      "id": "sam-carlton",
+      "name": "Sam Carlton",
+      "handle": "@ThatGuySam",
+      "lifetimeTokens": 124545138730,
+      "peakTokens": 3614665746,
+      "longestTaskMinutes": 946,
+      "currentStreak": 164,
+      "longestStreak": 164
+    },
     {
       "id": "elias-george",
       "name": "Elias George",

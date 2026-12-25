@@ -67,6 +67,19 @@
       "activitySeed": 1187
     },
     {
+      "id": "killerchg",
+      "name": "KillerChg",
+      "handle": "@c52myzdpwq",
+      "lifetimeTokens": 57500000000,
+      "peakTokens": 2799100000,
+      "longestTaskMinutes": 460,
+      "currentStreak": 52,
+      "longestStreak": 52,
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flag": "🇦🇷"
+    },
+    {
       "id": "piyalitt-ittichaiwong",
       "name": "Piyalitt Ittichaiwong",
       "handle": "@piyalitt",
@@ -80,19 +93,6 @@
       "currentStreak": 136,
       "longestStreak": 136,
       "activitySeed": 2215
-    },
-    {
-      "id": "killerchg",
-      "name": "KillerChg",
-      "handle": "@c52myzdpwq",
-      "lifetimeTokens": 49300000000,
-      "peakTokens": 2526800000,
-      "longestTaskMinutes": 257,
-      "currentStreak": 48,
-      "longestStreak": 48,
-      "country": "Argentina",
-      "countryCode": "AR",
-      "flag": "🇦🇷"
     },
     {
       "id": "wushuang-arvin",

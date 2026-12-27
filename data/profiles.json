@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T00:09:00.000Z",
+  "updatedAt": "2026-12-27T16:37:12.201Z",
   "profiles": [
+    {
+      "id": "edward-silvia",
+      "name": "Edward Silvia",
+      "handle": "@grtninja",
+      "lifetimeTokens": 351100000000,
+      "peakTokens": 9900000000,
+      "longestTaskMinutes": 1384,
+      "currentStreak": 104,
+      "longestStreak": 104
+    },
     {
       "id": "elias-george",
       "name": "Elias George",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:51:17.000Z",
+  "updatedAt": "2026-12-30T00:56:01Z",
   "profiles": [
     {
       "id": "elias-george",
@@ -21,6 +21,21 @@
       "longestTaskMinutes": 946,
       "currentStreak": 164,
       "longestStreak": 164
+    },
+    {
+      "id": "dynamicgoat",
+      "name": "dynamicgoat",
+      "handle": "@dynamicgoat",
+      "location": "",
+      "country": "",
+      "countryCode": "",
+      "flag": "",
+      "lifetimeTokens": 124300000000,
+      "peakTokens": 5900000000,
+      "longestTaskMinutes": 4740,
+      "currentStreak": 5,
+      "longestStreak": 77,
+      "activitySeed": 1168
     },
     {
       "id": "michael-wall",
@@ -108,21 +123,6 @@
       "currentStreak": 89,
       "longestStreak": 89,
       "activitySeed": 1471
-    },
-    {
-      "id": "dynamicgoat",
-      "name": "dynamicgoat",
-      "handle": "@dynamicgoat",
-      "location": "",
-      "country": "",
-      "countryCode": "",
-      "flag": "",
-      "lifetimeTokens": 42100000000,
-      "peakTokens": 4500000000,
-      "longestTaskMinutes": 4740,
-      "currentStreak": 36,
-      "longestStreak": 36,
-      "activitySeed": 1168
     },
     {
       "id": "vincent-defilippo",
